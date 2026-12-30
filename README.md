@@ -60,3 +60,7 @@ Windows、RTX 3070(8GB)、AIは Claude、編集ソフトは Filmora 16.2.11。�
 | Inworld Voice Isolator | 声の抜き出し(初期設定では使わない) | Apache 2.0 |
 
 このほか、`requirements.txt` と `requirements_inworld.txt` に書かれたライブラリと、uv を取得します。
+
+---
+
+作った人: 新卒社会人
