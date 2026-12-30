@@ -1,0 +1,5 @@
+torch==2.9.1
+torchaudio==2.9.1
+inworld-voice-isolation==1.5.0
+numpy==2.3.5
+av==16.0.1
